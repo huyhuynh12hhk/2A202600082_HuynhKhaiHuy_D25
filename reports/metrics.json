@@ -1,0 +1,21 @@
+{
+  "total_requests": 300,
+  "availability": 0.9933,
+  "error_rate": 0.0067,
+  "latency_p50_ms": 270.03,
+  "latency_p95_ms": 317.64,
+  "latency_p99_ms": 361.58,
+  "fallback_success_rate": 0.9623,
+  "cache_hit_rate": 0.7333,
+  "circuit_open_count": 6,
+  "recovery_time_ms": 2278.71036529541,
+  "estimated_cost": 0.034094,
+  "estimated_cost_saved": 0.22,
+  "scenarios": {
+    "primary_timeout_100": "pass",
+    "primary_flaky_50": "pass",
+    "all_healthy": "pass",
+    "cache_disabled": "pass",
+    "cache_enabled": "pass"
+  }
+}
